@@ -1,0 +1,23 @@
+body{
+    background-color: grey;
+    color: white;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    padding: 25%;
+}
+
+img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin: auto;
+}
+
+p, li, ul, h1, h2, img {
+    text-align: center;
+}
